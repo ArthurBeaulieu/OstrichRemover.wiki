@@ -1,0 +1,1 @@
+For more information, please visit the [ManaZeak organization](https://github.com/ManaZeak) for more projects about music hosting!
