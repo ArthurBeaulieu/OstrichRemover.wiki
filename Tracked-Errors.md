@@ -1,4 +1,4 @@
-This article explains for each four categories, the type and description of tested errors in the MzkOstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/d3/d3).
+This article explains for each four categories, the type and description of tested errors in the MzkOstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/ManaZeak/ManaZeak/wiki/Naming-convention).
 
 ## Category 1, File system naming inconsistencies
 
