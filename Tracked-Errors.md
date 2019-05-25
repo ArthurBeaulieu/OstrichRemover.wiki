@@ -2,7 +2,7 @@ This article explains for each four categories, the type and description of test
 
 ## Category 1, File system naming inconsistencies
 
-- File name *release artists* doesn't match the *artist* folder name (ErrorCode 00) ;
+- File name *release artists* doesn't match the *artist* folder name (**ErrorCode 00**) ;
 - file name *year* doesn't match the album folder name *year* (ErrorCode 01) ;
 - file name *album* doesn't match the *album* folder name (ErrorCode 02) ;
 - *year* is not the same on all physical files of the album (ErrorCode 17) ;
