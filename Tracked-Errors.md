@@ -2,31 +2,35 @@ This article explains for each four categories, the type and description of test
 
 ## Category 1, File system naming inconsistencies
 
-- File name *release artists* doesn't match the *artist* folder name ;
-- file name *year* doesn't match the album folder name *year* ;
-- file name *album* doesn't match the *album* folder name ;
-- *year* is not the same on all physical files of the album ;
-- the *file name* doesn't follow the naming convention.
+- File name *release artists* doesn't match the *artist* folder name (ErrorCode 00) ;
+- file name *year* doesn't match the album folder name *year* (ErrorCode 01) ;
+- file name *album* doesn't match the *album* folder name (ErrorCode 02) ;
+- *year* is not the same on all physical files of the album (ErrorCode 17) ;
+- the *file name* doesn't follow the naming convention (ErrorCode 18).
 
 ## Category 2, File system naming against ID3 tags
 
-- File name *year* doesn't math the track *year* tag ;
-- folder name *year* doesn't math the track *year* tag ;
-- file name *album* doesn't match the track *album* tag ;
-- folder name *album* doesn't match the track *album* tag;
-- file name *disc+track number* doesn't match the track *disc+track number* tag ;
-- file name *artists* doesn't match the track *artist* tag ;
-- title *remix artist* doesn't match the filename *artist* ;
-- file name *title* doesn't match the track *title* tag.
+- File name *year* doesn't math the track *year* tag (ErrorCode 03) ;
+- folder name *year* doesn't math the track *year* tag (ErrorCode 04) ;
+- file name *album* doesn't match the track *album* tag (ErrorCode 05) ;
+- folder name *album* doesn't match the track *album* tag (ErrorCode 06) ;
+- file name *disc+track number* doesn't match the track *disc+track number* tag (ErrorCode 07) ;
+- file name *artists* doesn't match the track *artist* tag (ErrorCode 08) ;
+- title *remix artist* doesn't match the filename *artist* (ErrorCode 09) ;
+- file name *title* doesn't match the track *title* tag (ErrorCode 10) ;
+- Release artist in folder name doesn't match the track album artist tag (ErrorCode 21).
 
 ## Category 3, ID3 tags inconsistencies
 
-- Some tag requested by the naming convention aren't filled in track ;
-- performer does not contains both the artist and the featuring artist ;
-- some tags are not alphabetically ordered, or properly ordered.
+- Some tag requested by the naming convention aren't filled in track (ErrorCode 11) ;
+- performer does not contains both the artist and the featuring artist (ErrorCode 12) ;
+- some tags are not alphabetically ordered, or properly ordered (ErrorCode 13) ;
+- cover is not a 1000x1000 jpg image (ErrorCode 19);
+- track has no embedded cover (ErrorCode 20) ;
+- cover format is not optimized (not jpg) (ErrorCode 22).
 
 ## Category 4, Tags coherence with against album analysis
 
-- Computed album *total track* is not equal to the track *total track* tag ;
-- computed album *total disc* is not equal to the track *total disc* tag ;
-- computed album *year* is not equal to the track *year* tag.
+- Computed album *total track* is not equal to the track *total track* tag (ErrorCode 14) ;
+- computed album *total disc* is not equal to the track *total disc* tag (ErrorCode 15) ;
+- computed album *year* is not equal to the track *year* tag (ErrorCode 16).
