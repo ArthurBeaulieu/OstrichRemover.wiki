@@ -27,7 +27,11 @@ This article explains for each four categories, the type and description of test
 - some tags are not alphabetically ordered, or properly ordered (*ErrorCode 13*) ;
 - cover is not a 1000x1000 jpg image (*ErrorCode 19*);
 - track has no embedded cover (*ErrorCode 20*) ;
-- cover format is not optimized (not jpg) (*ErrorCode 22*).
+- cover format is not optimized (not jpg) (*ErrorCode 22*)
+- BPM is not an integer (*ErrorCode 23*) ;
+- year is before 1900 or after today's year (*ErrorCode 24*) ;
+- invalid country value, it must be a trigram from NATO notation (*ErrorCode 25*) ;
+- lang trigram doesn't exists in list given by NATO (*ErrorCode 26*).
 
 ## Category 4, Tags coherence with against album analysis
 
