@@ -31,7 +31,9 @@ This article explains for each four categories, the type and description of test
 - BPM is not an integer (*ErrorCode 23*) ;
 - year is before 1900 or after today's year (*ErrorCode 24*) ;
 - invalid country value, it must be a trigram from NATO notation (*ErrorCode 25*) ;
-- lang trigram doesn't exists in list given by NATO (*ErrorCode 26*).
+- lang trigram doesn't exists in list given by NATO (*ErrorCode 26*) ;
+- genre tag is not correctly formed (*ErrorCode 27*) ;
+- genre doesn't exists in the [supported genre list](#) (*ErrorCode 28*).
 
 ## Category 4, Tags coherence with against album analysis
 
