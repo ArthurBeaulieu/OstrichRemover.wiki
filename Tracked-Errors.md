@@ -36,7 +36,7 @@ This article explains for each four categories, the type and description of test
 - genre doesn't exists in the [supported genre list](#) (*ErrorCode 28*) ;
 - compilation value isn't 0, 1, 2 or 3 (*ErrorCode 29*).
 
-## Category 4, Tags coherence with against album analysis
+## Category 4, Tags coherence against album analysis
 
 - Computed album *total track* is not equal to the track *total track* tag (*ErrorCode 14*) ;
 - computed album *total disc* is not equal to the track *total disc* tag (*ErrorCode 15*) ;
