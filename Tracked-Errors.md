@@ -1,4 +1,4 @@
-This article explains for each four categories, the type and description of tested errors in the MzkOstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/ManaZeak/ManaZeak/wiki/Naming-convention).
+This article explains for each four categories, the type and description of tested errors in the MzkOstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention).
 
 ## Category 1, File system naming inconsistencies
 
@@ -33,7 +33,7 @@ This article explains for each four categories, the type and description of test
 - invalid country value, it must be a trigram from NATO notation (*ErrorCode 25*) ;
 - lang trigram doesn't exists in list given by NATO (*ErrorCode 26*) ;
 - genre tag is not correctly formed (*ErrorCode 27*) ;
-- genre doesn't exists in the [supported genre list](#) (*ErrorCode 28*) ;
+- genre doesn't exists in the [supported genre list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Supported-genres-and-styles) (*ErrorCode 28*) ;
 - compilation value isn't 0, 1, 2 or 3 (*ErrorCode 29*).
 
 ## Category 4, Tags coherence against album analysis
