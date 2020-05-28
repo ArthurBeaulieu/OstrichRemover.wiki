@@ -1,3 +1,3 @@
 ## Pages
 
-- [Tracked errors](https://github.com/ManaZeak/MzkOstrichRemover/wiki/Tracked-Errors)
+- [Tracked errors](https://github.com/Arthur/OstrichRemover/wiki/Tracked-Errors)
