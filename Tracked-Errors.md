@@ -34,7 +34,8 @@ This article explains for each four categories, the type and description of test
 - lang trigram doesn't exists in list given by NATO (*ErrorCode 26*) ;
 - genre tag is not correctly formed (*ErrorCode 27*) ;
 - genre doesn't exists in the [supported genre list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Supported-genres-and-styles) (*ErrorCode 28*) ;
-- compilation value isn't 0, 1, 2 or 3 (*ErrorCode 29*).
+- compilation value isn't 0, 1, 2 or 3 (*ErrorCode 29*) ;
+- one tag has multiple field (*ErrorCode 32*).
 
 ## Category 4, Tags coherence against album analysis
 
