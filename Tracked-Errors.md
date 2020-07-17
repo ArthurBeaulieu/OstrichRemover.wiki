@@ -41,4 +41,6 @@ This article explains for each four categories, the type and description of test
 
 - Computed album *total track* is not equal to the track *total track* tag (*ErrorCode 14*) ;
 - computed album *total disc* is not equal to the track *total disc* tag (*ErrorCode 15*) ;
-- computed album *year* is not equal to the track *year* tag (*ErrorCode 16*).
+- computed album *year* is not equal to the track *year* tag (*ErrorCode 16*) ;
+- label tag is not consistent accross album (*ErrorCode 30*) ;
+- language tag is not consistent accross album (*ErrorCode 31*).
