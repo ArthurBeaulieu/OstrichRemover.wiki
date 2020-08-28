@@ -36,7 +36,9 @@ This article explains for each four categories, the type and description of test
 - genre doesn't exists in the [supported genre list](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Supported-genres-and-styles) (*ErrorCode 28*) ;
 - compilation value isn't 0, 1, 2 or 3 (*ErrorCode 29*) ;
 - one tag has multiple field (*ErrorCode 32*) ;
-- year tag doesn't match the year in released date tag (*ErrorCode 33*).
+- year tag doesn't match the year in released date tag (*ErrorCode 33*) ;
+- cover has no description (*ErrorCode 35*) ;
+- cover description doesn't match the `%album artists% - %year% - %album title% - Front.jpg` pattern (*ErrorCode 36*).
 
 ## Category 4, Tags coherence against album analysis
 
