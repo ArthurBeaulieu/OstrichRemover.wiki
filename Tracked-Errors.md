@@ -38,7 +38,8 @@ This article explains for each four categories, the type and description of test
 - one tag has multiple field (*ErrorCode 32*) ;
 - year tag doesn't match the year in released date tag (*ErrorCode 33*) ;
 - cover has no description (*ErrorCode 35*) ;
-- cover description doesn't match the `%album artists% - %year% - %album title% - Front.jpg` pattern (*ErrorCode 36*).
+- cover description doesn't match the `%album artists% - %year% - %album title% - Front.jpg` pattern (*ErrorCode 36*) ;
+- release date tag is not properly formatted ; it should be `YYY-MM-DD` (*ErrorCode 37*).
 
 ## Category 4, Tags coherence against album analysis
 
@@ -47,4 +48,5 @@ This article explains for each four categories, the type and description of test
 - computed album *year* is not equal to the track *year* tag (*ErrorCode 16*) ;
 - label tag is not consistent accross album (*ErrorCode 30*) ;
 - language tag is not consistent accross album (*ErrorCode 31*) ;
-- no cover, or more than one cover for album (*ErrorCode 34*).
+- no cover, or more than one cover for album (*ErrorCode 34*) ;
+- release date tag is not consistent accross album (*ErrorCode 38*).
