@@ -18,7 +18,8 @@ This article explains for each four categories, the type and description of test
 - file name *artists* doesn't match the track *artist* tag (*ErrorCode 08*) ;
 - title *remix artist* doesn't match the filename *artist* (*ErrorCode 09*) ;
 - file name *title* doesn't match the track *title* tag (*ErrorCode 10*) ;
-- Release artist in folder name doesn't match the track album artist tag (*ErrorCode 21*).
+- Release artist in folder name doesn't match the track album artist tag (*ErrorCode 21*) ;
+- Release date in folder name doesn't match the track release date tag (*ErrorCode 39*).
 
 ## Category 3, ID3 tags inconsistencies
 
