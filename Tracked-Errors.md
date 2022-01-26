@@ -1,4 +1,4 @@
-This article explains for each four categories, the type and description of tested errors in the MzkOstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention).
+This article explains for each five categories, the type and description of tested errors in the OstrichRemover script. For more precision about the naming convention, read about the [ManaZeak naming convention](https://github.com/ManaZeak/ManaZeak/wiki/%5BADM%5D-Naming-convention).
 
 ## Category 1, File system naming inconsistencies
 
@@ -51,3 +51,8 @@ This article explains for each four categories, the type and description of test
 - language tag is not consistent accross album (*ErrorCode 31*) ;
 - no cover, or more than one cover for album (*ErrorCode 34*) ;
 - release date tag is not consistent accross album (*ErrorCode 38*).
+
+## Category 5, Miscelaneous errors
+
+- album folder doesn't contain any files (*ErrorCode 40*) ;
+- album folder only contains a cover image (*ErrorCode 41*).
